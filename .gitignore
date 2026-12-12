@@ -1,3 +1,13 @@
 
 VS2017/.vs/
 VS2017/x64/
+
+# IDE files
+.vs/
+*.suo
+*.user
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.db-shm
+*.VC.db-wal
